@@ -3,173 +3,126 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arsène Genet Sauvage — Sound Recordist</title>
-<meta name="description" content="Arsène Genet Sauvage, sound recordist based in France. Location sound for documentaries, series and fiction, in Canada and France.">
-<link rel="stylesheet" href="style.css">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>Arsène Genet Sauvage — Production Sound Mixer</title>
+<meta name="description" content="Arsène Genet Sauvage, production sound mixer for documentary, fiction, commercials and television. Based in France, available internationally.">
 <link rel="canonical" href="https://arsenegenet.com/index-en.html">
 <link rel="alternate" hreflang="fr" href="https://arsenegenet.com/index.html">
+<link rel="alternate" hreflang="en" href="https://arsenegenet.com/index-en.html">
+<link rel="alternate" hreflang="x-default" href="https://arsenegenet.com/index.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Arsène Genet Sauvage — Sound Recordist">
-<meta property="og:description" content="Arsène Genet Sauvage, sound recordist based in France. Location sound for documentaries, series and fiction, in Canada and France.">
+<meta property="og:title" content="Arsène Genet Sauvage — Production Sound Mixer">
+<meta property="og:description" content="Arsène Genet Sauvage, production sound mixer for documentary, fiction, commercials and television. Based in France, available internationally.">
 <meta property="og:url" content="https://arsenegenet.com/index-en.html">
 <meta property="og:site_name" content="Arsène Genet Sauvage">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Arsène Genet Sauvage — Sound Recordist">
-<meta name="twitter:description" content="Arsène Genet Sauvage, sound recordist based in France. Location sound for documentaries, series and fiction, in Canada and France.">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://arsenegenet.com/videos/montage-fond-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Arsène Genet Sauvage — Production Sound Mixer">
+<meta name="twitter:description" content="Arsène Genet Sauvage, production sound mixer for documentary, fiction, commercials and television. Based in France, available internationally.">
+<meta name="twitter:image" content="https://arsenegenet.com/videos/montage-fond-poster.jpg">
+<meta name="theme-color" content="#020202">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Arsène Genet Sauvage","jobTitle":"Production Sound Mixer","description":"Production sound mixer (chef opérateur du son) for documentary, fiction, television and commercials.","url":"https://arsenegenet.com/","email":"mailto:arsene.genet@gmail.com","telephone":"+33612956509","knowsLanguage":["fr","en","it"],"areaServed":["Paris","Rennes","Nantes","Brittany","Western France","France","Belgium","International"],"sameAs":["https://www.linkedin.com/in/ars%C3%A8ne-genet-31521a88/"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="layout">
-
-  <aside class="sidebar">
-    <a href="index-en.html" class="brand">ARSÈNE<br>GENET<span>.</span>SAUVAGE</a>
-    <p class="role-tag">SOUND RECORDIST</p>
-    <p class="location-tag">Based in France — available for France &amp; international productions</p>
-    <nav>
-      <ul>
-        <li><a href="index-en.html" class="active">Home</a></li>
-        <li><a href="portfolio-en.html">Portfolio</a></li>
-        <li><a href="mailto:arsene.genet@gmail.com">Contact</a></li>
-      </ul>
+<canvas id="grain" aria-hidden="true"></canvas>
+<div class="crt" aria-hidden="true"></div>
+<header class="hero" id="accueil">
+  <div class="frame">
+    <video id="fond" muted loop playsinline autoplay preload="metadata" poster="videos/montage-fond-poster.jpg" aria-hidden="true">
+      <source src="videos/montage-fond-1280.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="top">
+    <a class="mark" href="index-en.html" aria-label="Home">AGS</a>
+    <nav class="menu" aria-label="Navigation">
+      <a href="portfolio-en.html">Portfolio</a>
+      <a href="index-en.html#contact">Contact</a>
+      <span class="hide-sm"><a href="index.html" hreflang="fr">FR</a> / <a class="on" href="index-en.html" hreflang="en">EN</a></span>
     </nav>
-    <div class="lang-switch">
-      <a href="index.html">FR</a><span>/</span><a href="index-en.html" class="active">EN</a>
-    </div>
-    <div class="sidebar-contact">
-      <a href="tel:+33612956509">+33 6 12 95 65 09</a>
+  </div>
+  <div class="signature">
+    <h1>Arsène<br>Genet Sauvage</h1>
+    <p class="role">Production Sound Mixer <span style="opacity:.55">/</span> Chef opérateur du son</p>
+    <p class="where">Based in France &middot; Available internationally</p>
+  </div>
+</header>
+
+<main>
+<section class="wrap intro grid" aria-labelledby="t-pres">
+  <div class="text">
+    <h2 class="label" id="t-pres">About</h2>
+    <p>Over the years and through the people I've met, between France and Canada, I have shaped my sensitivity and my approach to sound.</p>
+    <p>Today I work on fiction, documentary, commercial and television projects. I like to place my microphones wherever the story takes me, always searching for the right sonic texture.</p>
+    <div class="contact-line">
       <a href="mailto:arsene.genet@gmail.com">arsene.genet@gmail.com</a>
+      <a href="tel:+33612956509">+33 6 12 95 65 09</a>
+      <a href="https://wa.me/33612956509" target="_blank" rel="noopener">WhatsApp</a>
       <a href="https://www.linkedin.com/in/ars%C3%A8ne-genet-31521a88/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
-  </aside>
+    <div class="langs"><span class="label">Languages</span><span>French &middot; English &middot; Italian</span></div>
+  </div>
+  <figure class="photo"><img src="images/tournage-bn.jpg" width="1100" height="619" alt="Black and white behind-the-scenes photo: camera operator, camera, boom pole and sound mixer in the foreground, crew in front of a stone house" loading="lazy"></figure>
+</section>
 
-  <main>
-    <div class="carousel">
-      <div class="slide is-active" style="background-image:url('images/hero-cordes-au-coeur.jpg')">
-        <div class="scrim"></div>
-        <div class="caption">
-          <p class="eyebrow">Fiction short film — 15 min — 2026</p>
-          <h2>Cordes au Cœur</h2>
-          <a href="portfolio-en.html">View project</a>
-        </div>
-      </div>
-      <div class="slide" style="background-image:url('images/hero-1.jpg')">
-        <div class="scrim"></div>
-        <div class="caption">
-          <p class="eyebrow">Documentary series — 6 x 52 min — 2025</p>
-          <h2>Guardians of the Land</h2>
-          <a href="portfolio-en.html">View project</a>
-        </div>
-      </div>
-      <div class="slide" style="background-image:url('images/hero-2.jpg')">
-        <div class="scrim"></div>
-        <div class="caption">
-          <p class="eyebrow">Documentary — 90 min — 2025</p>
-          <h2>Les Enfants du Fleuve</h2>
-          <a href="portfolio-en.html">View project</a>
-        </div>
-      </div>
-      <div class="slide" style="background-image:url('images/hero-3.jpg')">
-        <div class="scrim"></div>
-        <div class="caption">
-          <p class="eyebrow">Documentary — 90 min — 2023–2024</p>
-          <h2>Sweetgrass</h2>
-          <a href="portfolio-en.html">View project</a>
-        </div>
-      </div>
-      <div class="slide" style="background-image:url('images/hero-4.jpg')">
-        <div class="scrim"></div>
-        <div class="caption">
-          <p class="eyebrow">Documentary series — 6 x 52 min — 2024</p>
-          <h2>Go North</h2>
-          <a href="portfolio-en.html">View project</a>
-        </div>
-      </div>
-      <div class="carousel-dots">
-        <button class="is-active" aria-label="Photo 1"></button>
-        <button aria-label="Photo 2"></button>
-        <button aria-label="Photo 3"></button>
-        <button aria-label="Photo 4"></button>
-        <button aria-label="Photo 5"></button>
-      </div>
-    </div>
+<section class="wrap index" aria-labelledby="t-sel">
+  <div class="index-head">
+    <h2 class="label" id="t-sel">Selected work</h2>
+    <a href="portfolio-en.html">Full portfolio</a>
+  </div>
+  <ul>
+    <li><a class="row" href="portfolio-en.html"><span class="y">2026</span><span class="t">Cordes au Cœur</span><span class="f">Fiction short film, 15 min</span><span class="p">Héritage Films</span></a></li>
+    <li><a class="row" href="portfolio-en.html"><span class="y">2026</span><span class="t">Menteuses !</span><span class="f">Documentary, 52 min</span><span class="p">Program33</span></a></li>
+    <li><a class="row" href="portfolio-en.html"><span class="y">2026</span><span class="t">Les Filles du Roy</span><span class="f">Feature film, 2nd sound assistant</span><span class="p">Avenue B Production</span></a></li>
+    <li><a class="row" href="portfolio-en.html"><span class="y">2026</span><span class="t">Anti K</span><span class="f">Documentary short, 25 min</span><span class="p">ThankYouAndGoodNight Production</span></a></li>
+    <li><a class="row" href="portfolio-en.html"><span class="y">2025</span><span class="t">Guardians of the Land</span><span class="f">Documentary series, 6 x 52 min</span><span class="p">Nikan Production</span></a></li>
+    <li><a class="row" href="portfolio-en.html"><span class="y">2025</span><span class="t">Les Enfants du Fleuve</span><span class="f">Documentary, 90 min</span><span class="p">Parafilms</span></a></li>
+    <li><a class="row" href="portfolio-en.html"><span class="y">2024</span><span class="t">Go North</span><span class="f">Documentary series, 6 x 52 min</span><span class="p">Nikan Production</span></a></li>
+    <li><a class="row" href="portfolio-en.html"><span class="y">2023</span><span class="t">Adonis</span><span class="f">Documentary, 90 min, 3 Gémeaux awards</span><span class="p">Extérieur Jour</span></a></li>
+  </ul>
+</section>
 
-    <section id="about">
-      <div class="wrap">
-        <p class="section-label">ABOUT</p>
-        <div class="about-grid">
-          <div>
-            <p>Over the years and the encounters along the way, between France and Canada, I've shaped my sensibility and my approach to sound.</p>
-            <p>Today I work on documentary, television, advertising and fiction projects.</p>
-            <p>I like to place my microphones wherever the story takes me, always searching for the right sound texture.</p>
-            <p>Would you like to know more? Get in touch.<br>+33 6 12 95 65 09</p>
-            <div class="cta-row" style="margin-top:24px;">
-              <a class="btn primary" href="mailto:arsene.genet@gmail.com">Discuss a project</a>
-              <a class="btn ghost" href="https://wa.me/33612956509" target="_blank" rel="noopener">WhatsApp</a>
-            </div>
-          </div>
-          <ul class="info-list">
-            <li><span>Phone</span><span>+33 6 12 95 65 09</span></li>
-            <li><span>Email</span><a href="mailto:arsene.genet@gmail.com">arsene.genet@gmail.com</a></li>
-            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/ars%C3%A8ne-genet-31521a88/" target="_blank" rel="noopener">Profile</a></li>
-            <li><span>Languages</span><span>FR · EN · IT</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
+<section class="prods" aria-labelledby="t-prod">
+  <h2 class="label wrap" id="t-prod">Productions</h2>
+  <div class="track">
+    <ul><li>Héritage Films</li><li>Program33</li><li>Les films de Nout</li><li>Avenue B Production</li><li>ThankYouAndGoodNight Production</li><li>Nikan Production</li><li>Parafilms</li><li>Extérieur Jour</li><li>France Télévisions</li><li>In Real Life</li><li>Nevada</li><li>Studiobymad</li><li>CFRT</li></ul>
+    <ul aria-hidden="true"><li>Héritage Films</li><li>Program33</li><li>Les films de Nout</li><li>Avenue B Production</li><li>ThankYouAndGoodNight Production</li><li>Nikan Production</li><li>Parafilms</li><li>Extérieur Jour</li><li>France Télévisions</li><li>In Real Life</li><li>Nevada</li><li>Studiobymad</li><li>CFRT</li></ul>
+  </div>
+</section>
 
-    <section id="equipment">
-      <div class="wrap">
-        <p class="section-label">EQUIPMENT</p>
-        <div class="gear-groups">
-          <div class="gear-group">
-            <h3>Recorder-mixers</h3>
-            <ul>
-              <li>Sound Devices 833</li>
-              <li>Sound Devices MixPre-10 II</li>
-            </ul>
-          </div>
-          <div class="gear-group">
-            <h3>Microphones</h3>
-            <ul>
-              <li>Stereo M/S #1 — DPA 4017B &amp; Schoeps CCM8</li>
-              <li>Stereo M/S #2 — Schoeps CCM41 &amp; Schoeps CCM8</li>
-              <li>DPA 2017</li>
-              <li>DPA 6060</li>
-              <li>Sanken COS-11</li>
-              <li>Cinela Pianissimo windshield</li>
-            </ul>
-          </div>
-          <div class="gear-group">
-            <h3>RF / Wireless Mics</h3>
-            <ul>
-              <li>Wisycom MCR 54 — quad receiver</li>
-              <li>Wisycom MTP 61 &amp; MTP 41</li>
-              <li>Lectrosonics UCR411</li>
-              <li>Lectrosonics SMA</li>
-            </ul>
-          </div>
-          <div class="gear-group">
-            <h3>Sync &amp; monitoring</h3>
-            <ul>
-              <li>Tentacle Sync E MKII</li>
-              <li>Tentacle Track E</li>
-              <li>Beyerdynamic DT 770 Pro</li>
-              <li>Sennheiser EK IEM G4</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
+<section class="wrap gear" aria-labelledby="t-mat">
+  <h2 class="label" id="t-mat">Equipment</h2>
+  <div class="gear-cols">
+    <div><h3>Recorders / mixers</h3><ul><li>Sound Devices 833</li><li>Sound Devices MixPre-10 II</li></ul></div>
+    <div><h3>Microphones</h3><ul><li>M/S stereo: DPA 4017B and Schoeps CCM8</li><li>M/S stereo: Schoeps CCM41 and Schoeps CCM8</li><li>DPA 2017, DPA 6060</li><li>Sanken COS-11</li><li>Cinela Pianissimo windshield</li></ul></div>
+    <div><h3>Wireless</h3><ul><li>Wisycom MCR 54, MTP 61, MTP 41</li><li>Lectrosonics UCR411, SMA</li></ul></div>
+    <div><h3>Sync and monitoring</h3><ul><li>Tentacle Sync E MKII, Track E</li><li>Beyerdynamic DT 770 Pro</li><li>Sennheiser EK IEM G4</li></ul></div>
+  </div>
+</section>
+</main>
 
-    <footer>
-      <div class="wrap">
-        <span>© 2026 Arsène Genet Sauvage</span>
-        <span><a href="mailto:arsene.genet@gmail.com">arsene.genet@gmail.com</a> · <a href="tel:+33612956509">+33 6 12 95 65 09</a></span>
-      </div>
-    </footer>
-  </main>
-</div>
+<section class="reel" aria-label="Behind-the-scenes photos">
+  <div class="reel-track">
+    <div class="reel-set"><img src="images/bande-bateau.jpg" width="693" height="520" alt="Behind the scenes: crew on a boat, smiling sound recordist" loading="lazy" decoding="async"><img src="images/trio-3.jpg" width="293" height="520" alt="Behind the scenes: boom operator and camera operator on a cliff path" loading="lazy" decoding="async"><video width="800" height="450" src="videos/traineau.mp4" poster="videos/traineau-poster.jpg" muted loop playsinline autoplay preload="none" aria-hidden="true"></video><img src="images/bande-boeufs.jpg" width="693" height="520" alt="Behind the scenes: boom operator beside an ox cart" loading="lazy" decoding="async"><img src="images/bande-rocher.jpg" width="693" height="520" alt="Behind the scenes: boom operator on a rocky slope" loading="lazy" decoding="async"><img src="images/trio-1.jpg" width="390" height="520" alt="Behind the scenes: boom operator on a sailboat deck" loading="lazy" decoding="async"><img src="images/bande-interview.jpg" width="693" height="520" alt="Behind the scenes: outdoor interview shoot, camera and boom on a stand" loading="lazy" decoding="async"><img src="images/voilier.jpg" width="924" height="520" alt="Behind the scenes: boom operator on a sailboat" loading="lazy" decoding="async"><img src="images/bande-glace.jpg" width="693" height="520" alt="Behind the scenes: shooting on the ice, in the sun" loading="lazy" decoding="async"><img src="images/bande-aurore.jpg" width="390" height="520" alt="Behind the scenes: portrait under the northern lights" loading="lazy" decoding="async"><img src="images/trio-4.jpg" width="390" height="520" alt="Behind the scenes: a boom operator's shadow on the sand" loading="lazy" decoding="async"><img src="images/bande-ours.jpg" width="693" height="520" alt="Behind the scenes: boom and gimbal rig facing a bear" loading="lazy" decoding="async"><img src="images/brume.jpg" width="846" height="520" alt="Behind the scenes: shooting in the mist, a boat in the distance" loading="lazy" decoding="async"><img src="images/trio-2.jpg" width="390" height="520" alt="Behind the scenes: boom and headphones in winter, in front of a snowmobile" loading="lazy" decoding="async"><img src="images/bande-portrait.jpg" width="347" height="520" alt="Behind the scenes: close-up portrait with headphones" loading="lazy" decoding="async"><img src="images/kayaks.jpg" width="693" height="520" alt="Behind the scenes: kayaks on the water" loading="lazy" decoding="async"></div>
+    <div class="reel-set" aria-hidden="true"><img src="images/bande-bateau.jpg" width="693" height="520" alt="" loading="lazy" decoding="async"><img src="images/trio-3.jpg" width="293" height="520" alt="" loading="lazy" decoding="async"><video width="800" height="450" src="videos/traineau.mp4" poster="videos/traineau-poster.jpg" muted loop playsinline autoplay preload="none" aria-hidden="true"></video><img src="images/bande-boeufs.jpg" width="693" height="520" alt="" loading="lazy" decoding="async"><img src="images/bande-rocher.jpg" width="693" height="520" alt="" loading="lazy" decoding="async"><img src="images/trio-1.jpg" width="390" height="520" alt="" loading="lazy" decoding="async"><img src="images/bande-interview.jpg" width="693" height="520" alt="" loading="lazy" decoding="async"><img src="images/voilier.jpg" width="924" height="520" alt="" loading="lazy" decoding="async"><img src="images/bande-glace.jpg" width="693" height="520" alt="" loading="lazy" decoding="async"><img src="images/bande-aurore.jpg" width="390" height="520" alt="" loading="lazy" decoding="async"><img src="images/trio-4.jpg" width="390" height="520" alt="" loading="lazy" decoding="async"><img src="images/bande-ours.jpg" width="693" height="520" alt="" loading="lazy" decoding="async"><img src="images/brume.jpg" width="846" height="520" alt="" loading="lazy" decoding="async"><img src="images/trio-2.jpg" width="390" height="520" alt="" loading="lazy" decoding="async"><img src="images/bande-portrait.jpg" width="347" height="520" alt="" loading="lazy" decoding="async"><img src="images/kayaks.jpg" width="693" height="520" alt="" loading="lazy" decoding="async"></div>
+  </div>
+</section>
 
+<section class="wrap contact" id="contact">
+  <h2 class="label">Contact</h2>
+  <a class="big" href="mailto:arsene.genet@gmail.com">arsene.genet@gmail.com</a>
+  <p class="small"><a href="tel:+33612956509">+33 6 12 95 65 09</a> &middot; <a href="https://wa.me/33612956509" target="_blank" rel="noopener">WhatsApp</a> &middot; <a href="https://www.linkedin.com/in/ars%C3%A8ne-genet-31521a88/" target="_blank" rel="noopener">LinkedIn</a></p>
+</section>
+
+<p class="zone">Available in Paris, Rennes, Nantes, Brittany, all of western France and Belgium.</p>
+<footer>
+  <span>&copy; 2026 Arsène Genet Sauvage</span>
+  <span><a href="mailto:arsene.genet@gmail.com">arsene.genet@gmail.com</a> &middot; <a href="tel:+33612956509">+33 6 12 95 65 09</a></span>
+</footer>
 <script src="script.js"></script>
 </body>
 </html>

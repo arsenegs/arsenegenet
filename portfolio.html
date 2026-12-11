@@ -4,168 +4,139 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio — Arsène Genet Sauvage</title>
-<meta name="description" content="Productions récentes d'Arsène Genet Sauvage, preneur de son : documentaires, séries et fictions.">
-<link rel="stylesheet" href="style.css">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="description" content="Productions récentes d'Arsène Genet Sauvage, chef opérateur du son : documentaires, séries, fictions et émissions.">
 <link rel="canonical" href="https://arsenegenet.com/portfolio.html">
+<link rel="alternate" hreflang="fr" href="https://arsenegenet.com/portfolio.html">
 <link rel="alternate" hreflang="en" href="https://arsenegenet.com/portfolio-en.html">
+<link rel="alternate" hreflang="x-default" href="https://arsenegenet.com/portfolio.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Portfolio — Arsène Genet Sauvage">
-<meta property="og:description" content="Productions récentes d'Arsène Genet Sauvage, preneur de son : documentaires, séries et fictions.">
+<meta property="og:description" content="Productions récentes d'Arsène Genet Sauvage, chef opérateur du son : documentaires, séries, fictions et émissions.">
 <meta property="og:url" content="https://arsenegenet.com/portfolio.html">
 <meta property="og:site_name" content="Arsène Genet Sauvage">
-<meta name="twitter:card" content="summary">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://arsenegenet.com/videos/montage-fond-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Portfolio — Arsène Genet Sauvage">
-<meta name="twitter:description" content="Productions récentes d'Arsène Genet Sauvage, preneur de son : documentaires, séries et fictions.">
+<meta name="twitter:description" content="Productions récentes d'Arsène Genet Sauvage, chef opérateur du son : documentaires, séries, fictions et émissions.">
+<meta name="twitter:image" content="https://arsenegenet.com/videos/montage-fond-poster.jpg">
+<meta name="theme-color" content="#020202">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="layout">
-
-  <aside class="sidebar">
-    <a href="index.html" class="brand">ARSÈNE<br>GENET<span>.</span>SAUVAGE</a>
-    <p class="role-tag">PRENEUR DE SON</p>
-    <p class="location-tag">Basé en France — disponible France &amp; international</p>
-    <nav>
-      <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="portfolio.html" class="active">Portfolio</a></li>
-        <li><a href="mailto:arsene.genet@gmail.com">Contact</a></li>
-      </ul>
+<canvas id="grain" aria-hidden="true"></canvas>
+<div class="crt" aria-hidden="true"></div>
+<header class="pf-head">
+  <div class="top">
+    <a class="mark" href="index.html" aria-label="Accueil">AGS</a>
+    <nav class="menu" aria-label="Navigation">
+      <a href="portfolio.html" class="on">Portfolio</a>
+      <a href="index.html#contact">Contact</a>
+      <span class="hide-sm"><a class="on" href="portfolio.html" hreflang="fr">FR</a> / <a href="portfolio-en.html" hreflang="en">EN</a></span>
     </nav>
-    <div class="lang-switch">
-      <a href="portfolio.html" class="active">FR</a><span>/</span><a href="portfolio-en.html">EN</a>
+  </div>
+  <h1 class="pf-title">Portfolio</h1>
+  <p class="pf-intro">Productions récentes, en tant que chef opérateur du son — du documentaire à la fiction.</p>
+</header>
+<main class="wrap">
+  <div class="filters" role="group" aria-label="Filtrer les productions" hidden>
+    <button type="button" data-filter="all" aria-pressed="true">Tout</button>
+    <button type="button" data-filter="fiction" aria-pressed="false">Fiction</button>
+    <button type="button" data-filter="documentaire" aria-pressed="false">Documentaire</button>
+    <button type="button" data-filter="emissions" aria-pressed="false">Émissions &amp; web</button>
+  </div>
+  <div class="port-grid">
+    <a class="port-card" data-cat="fiction" href="https://www.instagram.com/heritage_films/" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/cordes-au-coeur.jpg" alt="Cordes au Cœur" loading="lazy"></div>
+      <h3>Cordes au Cœur</h3>
+      <p class="meta">Court métrage de fiction, comédie musicale — 15 min — 2026 — Réal. Axel Würsten — Héritage Films — <span class="status">En production</span></p>
+    </a>
+    <a class="port-card" data-cat="documentaire" href="https://program33.com/" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/menteuses.jpg" alt="Menteuses !" loading="lazy"></div>
+      <h3>Menteuses !</h3>
+      <p class="meta">Documentaire unitaire — 52 min — 2026 — Réal. Julien Hillion — Program33 — <span class="status">En production</span></p>
+    </a>
+    <a class="port-card" data-cat="documentaire" href="https://thankyouandgoodnight.be/" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/thank-you-and-goodnight.jpg" alt="Anti K" loading="lazy"></div>
+      <h3>Anti K</h3>
+      <p class="meta">Court métrage documentaire — 25 min — 2026 — Réal. Audrey Nzinga &amp; Ilayda Passero — ThankYouAndGoodNight Production (DocLab RTBF) — <span class="status">En production</span></p>
+    </a>
+    <div class="port-card" data-cat="fiction">
+      <div class="port-thumb"><img src="images/portfolio/les-filles-du-roy.jpg" alt="Les Filles du Roy" loading="lazy"><span class="role-badge">2<sup>e</sup> assistant son</span></div>
+      <h3>Les Filles du Roy</h3>
+      <p class="meta">Long métrage de fiction — 2026 — Réal. Pascal Plante — Avenue B Production — <span class="status">En production</span></p>
     </div>
-    <div class="sidebar-contact">
-      <a href="tel:+33612956509">+33 6 12 95 65 09</a>
-      <a href="mailto:arsene.genet@gmail.com">arsene.genet@gmail.com</a>
-      <a href="https://www.linkedin.com/in/ars%C3%A8ne-genet-31521a88/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </aside>
-
-  <main>
-    <section style="padding-top:64px;">
-      <div class="wrap">
-        <p class="section-label">PORTFOLIO</p>
-        <p class="log-intro">Productions récentes, en tant que preneur de son / chef opérateur du son — du documentaire à la fiction.</p>
-
-        <div class="filters" role="group" aria-label="Filtrer les productions" hidden>
-          <button type="button" data-filter="all" aria-pressed="true">Tout</button>
-          <button type="button" data-filter="fiction" aria-pressed="false">Fiction</button>
-          <button type="button" data-filter="documentaire" aria-pressed="false">Documentaire</button>
-          <button type="button" data-filter="emissions" aria-pressed="false">Émissions &amp; web</button>
-        </div>
-
-        <div class="port-grid">
-
-          <a class="port-card" data-cat="fiction" href="https://www.instagram.com/heritage_films/" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/cordes-au-coeur.jpg" alt="Cordes au Cœur"></div>
-            <h3>Cordes au Cœur</h3>
-            <p class="meta">Court métrage de fiction, comédie musicale — 15 min — 2026 — Réal. Axel Würsten — Héritage Films — <span class="status">En production</span></p>
-          </a>
-
-          <a class="port-card" data-cat="documentaire" href="https://program33.com/" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/menteuses.jpg" alt="Menteuses !"></div>
-            <h3>Menteuses !</h3>
-            <p class="meta">Documentaire unitaire — 52 min — 2026 — Réal. Julien Hillion — Program33 — <span class="status">En production</span></p>
-          </a>
-
-          <a class="port-card" data-cat="documentaire" href="https://thankyouandgoodnight.be/" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/thank-you-and-goodnight.jpg" alt="Anti K"></div>
-            <h3>Anti K</h3>
-            <p class="meta">Court métrage documentaire — 25 min — 2026 — Réal. Audrey Nzinga &amp; Ilayda Passero — ThankYouAndGoodNight Production (DocLab RTBF) — <span class="status">En production</span></p>
-          </a>
-
-          <div class="port-card" data-cat="fiction">
-            <div class="port-thumb"><img src="images/portfolio/les-filles-du-roy.jpg" alt="Les Filles du Roy"><span class="role-badge">2<sup>e</sup> assistant son</span></div>
-            <h3>Les Filles du Roy</h3>
-            <p class="meta">Long métrage de fiction — 2026 — Réal. Pascal Plante — Avenue B Production — <span class="status">En production</span></p>
-          </div>
-
-          <a class="port-card" data-cat="documentaire" href="https://nikanprod.com/" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/guardians-of-the-land.jpg" alt="Guardians of the Land"></div>
-            <h3>Guardians of the Land</h3>
-            <p class="meta">Série documentaire — 6 x 52 min — 2025 — Réal. Kim O'Bomsawin — Nikan Production — <span class="status">En production</span></p>
-          </a>
-
-          <a class="port-card" data-cat="documentaire" href="https://www.parafilms.com/" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/les-enfants-du-fleuve.jpg" alt="Les Enfants du Fleuve"></div>
-            <h3>Les Enfants du Fleuve</h3>
-            <p class="meta">Documentaire — 90 min — 2025 — Réal. Noé Sardet — Parafilms — <span class="status">En production</span></p>
-          </a>
-
-          <a class="port-card" data-cat="documentaire" href="https://www.youtube.com/watch?v=QeYa-veN5Dw" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/le-serment-dhippocrate.jpg" alt="Le Serment d'Hippocrate"></div>
-            <h3>Le Serment d'Hippocrate</h3>
-            <p class="meta">Documentaire — 90 min — 2024–2025 — Réal. Nadia Zouaoui — Nadiaz Production</p>
-          </a>
-
-          <a class="port-card" data-cat="documentaire" href="https://nikanprod.com/realisations/voyager-le-nord/" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/go-north.jpg" alt="Go North"></div>
-            <h3>Go North</h3>
-            <p class="meta">Série documentaire — 6 x 52 min — 2024 — Réal. Kim O'Bomsawin — Nikan Production</p>
-          </a>
-
-          <a class="port-card" data-cat="documentaire" href="https://www.extjour.com/adonis" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/adonis.jpg" alt="Adonis"></div>
-            <h3>Adonis</h3>
-            <p class="meta">Documentaire — 90 min — 2023 — Réal. Jérémie Battaglia — Extérieur Jour — Télé-Québec — <span class="status">3 prix Gémeaux</span></p>
-          </a>
-
-          <a class="port-card" data-cat="documentaire" href="https://couperlecordon.productionscolorees.com/" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/couper-le-cordon.jpg" alt="Couper le Cordon"></div>
-            <h3>Couper le Cordon</h3>
-            <p class="meta">Documentaire — 90 min — 2023–2024 — Réal. Émilie Porry — Productions Colorées</p>
-          </a>
-
-          <a class="port-card" data-cat="documentaire" href="https://majorproductions.ca/production/sweetgrass/" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/sweetgrass.jpg" alt="Sweetgrass"></div>
-            <h3>Sweetgrass</h3>
-            <p class="meta">Documentaire — 90 min — 2023–2024 — Réal. Melissa Major — Major Production — <span class="status">En production</span></p>
-          </a>
-
-          <a class="port-card" data-cat="documentaire" href="https://www.lesfilmsdici.fr/fr/en-production/5198-hyper-lieux-les-nouvelles-geographies-de-la-mondialisation.html" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/hyperlieux.jpg" alt="Hyperlieux"></div>
-            <h3>Hyperlieux</h3>
-            <p class="meta">Série documentaire — 6 x 26 min — 2022 — Les Films d'Ici — Arte</p>
-          </a>
-
-          <a class="port-card" data-cat="fiction" href="https://www.youtube.com/@tesrefait/videos" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/tes-refait.jpg" alt="T'es refait"></div>
-            <h3>T'es refait</h3>
-            <p class="meta">Websérie docu-fiction — 30 x 1 min — 2022 — Réal. Mathias Monnet — Métronome Vidéo</p>
-          </a>
-
-          <a class="port-card" data-cat="emissions" href="https://www.france.tv/slash/ca-rec/" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/ca-rec.jpg" alt="Ça rec"></div>
-            <h3>Ça rec</h3>
-            <p class="meta">Émission web — 5 x 20 min — 2021–2022 — Réal. Camelia Kheiredine — France TV Slash</p>
-          </a>
-
-          <a class="port-card" data-cat="emissions" href="https://www.france.tv/slash/moonwalk/" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/moonwalk.jpg" alt="Moonwalk"></div>
-            <h3>Moonwalk</h3>
-            <p class="meta">Émission web — 5 x 20 min — 2021–2022 — Réal. Oumar Diawara — France TV Slash</p>
-          </a>
-
-          <a class="port-card" data-cat="emissions" href="https://www.france.tv/slash/sexy-soucis/" target="_blank" rel="noopener">
-            <div class="port-thumb"><img src="images/portfolio/sexy-soucis.jpg" alt="Sexy Soucis"></div>
-            <h3>Sexy Soucis</h3>
-            <p class="meta">Capsules — 100 x 5 min — 2022 — France TV Slash</p>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <footer>
-      <div class="wrap">
-        <span>© 2026 Arsène Genet Sauvage</span>
-        <span><a href="mailto:arsene.genet@gmail.com">arsene.genet@gmail.com</a> · <a href="tel:+33612956509">+33 6 12 95 65 09</a></span>
-      </div>
-    </footer>
-  </main>
-</div>
-
+    <a class="port-card" data-cat="documentaire" href="https://nikanprod.com/" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/guardians-of-the-land.jpg" alt="Guardians of the Land" loading="lazy"></div>
+      <h3>Guardians of the Land</h3>
+      <p class="meta">Série documentaire — 6 x 52 min — 2025 — Réal. Kim O'Bomsawin — Nikan Production — <span class="status">En production</span></p>
+    </a>
+    <a class="port-card" data-cat="documentaire" href="https://www.parafilms.com/" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/les-enfants-du-fleuve.jpg" alt="Les Enfants du Fleuve" loading="lazy"></div>
+      <h3>Les Enfants du Fleuve</h3>
+      <p class="meta">Documentaire — 90 min — 2025 — Réal. Noé Sardet — Parafilms — <span class="status">En production</span></p>
+    </a>
+    <a class="port-card" data-cat="documentaire" href="https://www.youtube.com/watch?v=QeYa-veN5Dw" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/le-serment-dhippocrate.jpg" alt="Le Serment d'Hippocrate" loading="lazy"></div>
+      <h3>Le Serment d'Hippocrate</h3>
+      <p class="meta">Documentaire — 90 min — 2024–2025 — Réal. Nadia Zouaoui — Nadiaz Production</p>
+    </a>
+    <a class="port-card" data-cat="documentaire" href="https://nikanprod.com/realisations/voyager-le-nord/" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/go-north.jpg" alt="Go North" loading="lazy"></div>
+      <h3>Go North</h3>
+      <p class="meta">Série documentaire — 6 x 52 min — 2024 — Réal. Kim O'Bomsawin — Nikan Production</p>
+    </a>
+    <a class="port-card" data-cat="documentaire" href="https://www.extjour.com/adonis" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/adonis.jpg" alt="Adonis" loading="lazy"></div>
+      <h3>Adonis</h3>
+      <p class="meta">Documentaire — 90 min — 2023 — Réal. Jérémie Battaglia — Extérieur Jour — Télé-Québec — <span class="status">3 prix Gémeaux</span></p>
+    </a>
+    <a class="port-card" data-cat="documentaire" href="https://couperlecordon.productionscolorees.com/" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/couper-le-cordon.jpg" alt="Couper le Cordon" loading="lazy"></div>
+      <h3>Couper le Cordon</h3>
+      <p class="meta">Documentaire — 90 min — 2023–2024 — Réal. Émilie Porry — Productions Colorées</p>
+    </a>
+    <a class="port-card" data-cat="documentaire" href="https://majorproductions.ca/production/sweetgrass/" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/sweetgrass.jpg" alt="Sweetgrass" loading="lazy"></div>
+      <h3>Sweetgrass</h3>
+      <p class="meta">Documentaire — 90 min — 2023–2024 — Réal. Melissa Major — Major Production — <span class="status">En production</span></p>
+    </a>
+    <a class="port-card" data-cat="documentaire" href="https://www.lesfilmsdici.fr/fr/en-production/5198-hyper-lieux-les-nouvelles-geographies-de-la-mondialisation.html" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/hyperlieux.jpg" alt="Hyperlieux" loading="lazy"></div>
+      <h3>Hyperlieux</h3>
+      <p class="meta">Série documentaire — 6 x 26 min — 2022 — Les Films d'Ici — Arte</p>
+    </a>
+    <a class="port-card" data-cat="fiction" href="https://www.youtube.com/@tesrefait/videos" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/tes-refait.jpg" alt="T'es refait" loading="lazy"></div>
+      <h3>T'es refait</h3>
+      <p class="meta">Websérie docu-fiction — 30 x 1 min — 2022 — Réal. Mathias Monnet — Métronome Vidéo</p>
+    </a>
+    <a class="port-card" data-cat="emissions" href="https://www.france.tv/slash/ca-rec/" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/ca-rec.jpg" alt="Ça rec" loading="lazy"></div>
+      <h3>Ça rec</h3>
+      <p class="meta">Émission web — 5 x 20 min — 2021–2022 — Réal. Camelia Kheiredine — France TV Slash</p>
+    </a>
+    <a class="port-card" data-cat="emissions" href="https://www.france.tv/slash/moonwalk/" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/moonwalk.jpg" alt="Moonwalk" loading="lazy"></div>
+      <h3>Moonwalk</h3>
+      <p class="meta">Émission web — 5 x 20 min — 2021–2022 — Réal. Oumar Diawara — France TV Slash</p>
+    </a>
+    <a class="port-card" data-cat="emissions" href="https://www.france.tv/slash/sexy-soucis/" target="_blank" rel="noopener">
+      <div class="port-thumb"><img src="images/portfolio/sexy-soucis.jpg" alt="Sexy Soucis" loading="lazy"></div>
+      <h3>Sexy Soucis</h3>
+      <p class="meta">Capsules — 100 x 5 min — 2022 — France TV Slash</p>
+    </a>
+  </div>
+</main>
+<p class="zone">Intervient à Paris, Rennes, Nantes, en Bretagne, dans tout l'ouest de la France et en Belgique.</p>
+<footer>
+  <span>&copy; 2026 Arsène Genet Sauvage</span>
+  <span><a href="mailto:arsene.genet@gmail.com">arsene.genet@gmail.com</a> &middot; <a href="tel:+33612956509">+33 6 12 95 65 09</a></span>
+</footer>
 <script src="script.js"></script>
 </body>
 </html>
