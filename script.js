@@ -66,3 +66,32 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 });
+
+// ---- texte du hero (couleur opposée à la vidéo) : à chaque changement de plan, le texte réapparaît en fondu ----
+(function(){
+  var v=document.getElementById('fond'); if(!v) return;
+  var els=[].slice.call(document.querySelectorAll('.hero .adapt'));
+  if(!els.length) return;
+  var cv=document.createElement('canvas'), W=64, H=36; cv.width=W; cv.height=H;
+  var cx=cv.getContext('2d',{willReadFrequently:true});
+  var prev=null, busy=false;
+  function tick(){
+    try{
+      if(v.readyState<2||!v.videoWidth||v.paused) return;
+      cx.drawImage(v,0,0,W,H);
+      var d=cx.getImageData(0,0,W,H).data, s=0;
+      for(var i=0;i<d.length;i+=16) s+=(0.2126*d[i]+0.7152*d[i+1]+0.0722*d[i+2]);
+      var lum=s/(d.length/16)/255;
+      if(prev!==null && Math.abs(lum-prev)>0.12 && !busy){
+        busy=true;
+        els.forEach(function(el){el.classList.add('dip');});
+        requestAnimationFrame(function(){requestAnimationFrame(function(){
+          els.forEach(function(el){el.classList.remove('dip');});
+          setTimeout(function(){busy=false;},600);
+        });});
+      }
+      prev=lum;
+    }catch(e){ /* canvas bloqué (ex. file://) : pas de fondu, l'effet d'opposition reste actif */ }
+  }
+  setInterval(tick,80);
+})();
