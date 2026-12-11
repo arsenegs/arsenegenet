@@ -22,3 +22,7 @@ Pour changer de montage : remplace ces fichiers en gardant les mêmes noms.
 ## Bandeau de photos
 Dans index.html et index-en.html, section class="reel" : chaque photo est une balise <img>.
 Les deux blocs "reel-set" doivent rester identiques (le second sert à la boucle sans coupure).
+
+## Cache
+Les vidéos et fichiers css/js sont versionnés (-v2, ?v=7) pour forcer les navigateurs à recharger. Tu peux supprimer de ton dépôt les anciens montage-fond-1280.mp4 et montage-fond-portrait.mp4.
+lenis.min.js = défilement doux (bibliothèque Lenis, licence MIT).
